@@ -1,0 +1,92 @@
+.container {
+  display: flex;
+  height: 95%;
+  gap: 16px;
+  padding: 16px;
+}
+.vehicles-container {
+  min-width: 310px;
+  background-color: #fff;
+  padding: 28px 16px;
+  border: 1px solid #eaecf0;
+  border-radius: 12px;
+  box-shadow:
+    0px 1px 3px rgba(16, 24, 40, 0.1),
+    0px 1px 2px rgba(16, 24, 40, 0.06);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.map-container {
+  width: 100%;
+
+  border-radius: 12px;
+  overflow: hidden;
+}
+.map {
+  height: 100%;
+}
+
+.bus-container {
+  padding: 16px 12px;
+  background-color: #f2f4f7;
+  margin-bottom: 12px;
+  border-radius: 12px;
+}
+.bus-container:hover {
+  cursor: pointer;
+}
+
+.bus-container .header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.bus-container .title {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.bus-container .status {
+  border-radius: 24px;
+  padding: 4px 8px;
+  background-color: #039855;
+  font-size: 12px;
+  color: #fff;
+}
+
+.bus-container p {
+  margin: 0;
+}
+
+.bus-container .coords {
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.control-container {
+  display: flex;
+  flex-direction: column;
+  padding: 8px 12px;
+  gap: 6px;
+  background-color: #f2f4f7;
+  border-radius: 16px;
+}
+
+.control-container .inner-con {
+  display: flex;
+  gap: 6px;
+}
+.control-container .inner-con button {
+  width: 100%;
+  height: 46px;
+  border: none;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0px 1px 2px rgba(16, 24, 40, 0.05);
+}
+
+.control-container .inner-con button:hover {
+  background-color: #fedf89;
+  cursor: pointer;
+}
